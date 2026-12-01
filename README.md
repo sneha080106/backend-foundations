@@ -81,6 +81,8 @@ A few notes:
 - Environment variables and deployment
 - A full-stack project that connects this to my [frontend-foundations](https://github.com/sneha080106/frontend-foundations) work
 
+  In progress ...
+
 ## About
 
 Built by [Sneha](https://github.com/sneha080106) while learning backend development step by step.
